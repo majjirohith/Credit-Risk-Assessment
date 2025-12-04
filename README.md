@@ -35,7 +35,7 @@ This project analyzes 50,000+ loan applications to build a credit risk model and
 - **Statistical Analysis:** Chi-square tests for significance
 - **Comprehensive Visualizations:** Risk distribution, trade-off curves, sensitivity analysis
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 - **Python 3.10**
 - **Machine Learning:** scikit-learn, pandas, numpy
@@ -87,7 +87,7 @@ pip install -r requirements.txt
 - Get Lending Club dataset from [Kaggle](https://www.kaggle.com/datasets/ethon0426/lending-club-20072020q1)
 - Place `accepted_2007_to_2018Q4.csv.gz` in project root
 
-## 🎮 Usage
+##  Usage
 
 ### Run Complete Pipeline
 ```bash
@@ -111,7 +111,7 @@ After running the scripts, you'll get:
 - A/B test comparison charts
 - Interactive dashboard at `http://localhost:8501`
 
-## 📈 Visualizations
+##  Visualizations
 
 The project generates several visualizations:
 - Risk-Approval Trade-off Curve
@@ -119,14 +119,14 @@ The project generates several visualizations:
 - Financial Impact Comparison
 - Threshold Sensitivity Analysis
 
-## 💡 Key Insights
+##  Key Insights
 
 1. **No Universal Solution:** The "best" strategy depends on company stage, risk appetite, and competitive dynamics
 2. **Quantified Trade-offs:** Growing approval by 46% increases defaults by 32%
 3. **Statistical Rigor:** All results tested for significance (p < 0.05)
 4. **Decision Framework:** Enables product teams to choose strategies based on business context
 
-## 🎓 Learning Outcomes
+##  Learning Outcomes
 
 This project demonstrates:
 - End-to-end ML pipeline (data prep → modeling → evaluation)
@@ -135,25 +135,21 @@ This project demonstrates:
 - Trade-off analysis and decision frameworks
 - Data visualization and dashboard development
 
-## 📝 Future Enhancements
+##  Future Enhancements
 
 - [ ] Add more sophisticated models (XGBoost, LightGBM)
 - [ ] Incorporate profit optimization directly into model training
 - [ ] Multi-armed bandit testing for dynamic threshold adjustment
 - [ ] Real-time API for loan approval predictions
 
-## 👤 Author
+##  Author
 
 **Rohith Majji**
 - LinkedIn: [linkedin.com/in/rohith-majji-008563289](https://linkedin.com/in/rohith-majji-008563289)
 - GitHub: [@majjirohith](https://github.com/majjirohith)
 - Email: majjirohith@gmail.com
 
-## 📄 License
-
-This project is open source and available under the MIT License.
-
-## 🙏 Acknowledgments
+##  Acknowledgments
 
 - Dataset: Lending Club (via Kaggle)
 - Inspired by real-world credit risk management challenges in fintech
