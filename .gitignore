@@ -1,0 +1,31 @@
+# Data files (too large for GitHub)
+*.csv
+*.csv.gz
+*.gzip
+*.pkl
+*.parquet
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Plots (optional - remove this line if you want to include PNGs)
+# *.png
